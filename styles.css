@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); /* Fundo degradê azul */
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Título Principal */
+#titulo-inicial {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Caixa de Explicação (Card) */
+#explicacao {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px); /* Efeito de vidro */
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 500px;
+    text-align: center;
+    font-weight: 300;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+label {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    display: block;
+}
+
+input[type="number"] {
+    padding: 12px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 8px 0 0 8px; 
+    width: 100px;
+    outline: none;
+    color: #333;
+}
+
+/* Botão de Enviar */
+#enviar {
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    background-color: #ffcc00;
+    color: #333;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+#enviar:hover {
+    background-color: #ffdb4d;
+    transform: scale(1.05);
+}
+
+#enviar:active {
+    transform: scale(0.95);
+}
